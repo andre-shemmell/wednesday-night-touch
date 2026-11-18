@@ -1,5 +1,103 @@
 [
   {
+    "id": "the-wrap-grand-final",
+    "round": "Grand Final",
+    "date": "2026-11-18",
+    "title": "The Wrap: E Grade Grand Final Epic, Jayden's 4-Try Clinic & Mitch's Heroic Chase (7-10 vs Bonsai)",
+    "matchId": "2026-11-18-grand-final",
+    "isAudioReady": true,
+    "modelUsed": "gemini-3.8-flash-tts",
+    "durationSeconds": 362.6,
+    "formattedDuration": "6:02",
+    "audioUrl": "/audio/the-wrap-grand-final.wav",
+    "stagedNative": true,
+    "hosts": [
+      {
+        "name": "Mick \"The Rocket\" Ryan",
+        "voice": "en-au-csagent-1",
+        "role": "Colour Commentator"
+      },
+      {
+        "name": "Gazza Shemmell",
+        "voice": "en-au-tutor-5",
+        "role": "Tactical Analyst"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Gazza",
+        "style": "measured, intense, gripping broadcast tone",
+        "text": "Seven tries apiece on Field Four at Cleveland Showgrounds, five minutes left on the Grand Final clock, one teammate vomiting in the far corner after chasing down a ninety-metre intercept, and another diving across the tryline with a thumb popped back into its socket minutes earlier. Welcome to the E Grade Grand Final edition of The Wrap for Point Takeaway. Gazza here with Mick, and championship deciders do not get braver than Wednesday night."
+      },
+      {
+        "speaker": "Mick",
+        "style": "earnest, breathless, emotional",
+        "text": "My heart is still racing just rewinding the tape, Gaz. Seven to ten against Bonsai on a dry green paddock, three-four down at the break, and our ten troops left every single drop of petrol out there. You had Mack away at Year Eleven presentations up for School Captain, BJ crook at home with a nasty virus, and yet Reece, Dylan, Joely, Cam, Matt, Peter, Adrian, Jayden, Nev, and Mitch pushed those electric youngsters right to the edge."
+      },
+      {
+        "speaker": "Gazza",
+        "style": "analytical, crisp, paced",
+        "text": "We could not have asked for a cleaner opening tap. Cam charged straight up the middle to set the platform, and Jayden, straight off wedding celebrations last week, sliced between two shellshocked Bonsai defenders for one-nil before the grass had even settled. Barely two minutes later, though, Bonsai showed their counterpunching speed from close range to square it at one-one."
+      },
+      {
+        "speaker": "Mick",
+        "style": "excited, animated, impressed",
+        "text": "<gasp> From there it turned into an absolute midfield trench war! Matt and Joely drove us forward, Reece dived over only to get tagged right on the white line, and our defensive wall stood tall. Dylan pulled off two outrageous goal-line savers, Joely and Cam shut down wave after wave of rapid runners, and when Jayden split them to put Reece over cleanly for two-one, you felt the trophy within reach!"
+      },
+      {
+        "speaker": "Gazza",
+        "style": "dry humor, observant, wry",
+        "text": "<chuckle> Nifty Nev certainly left his stamp on the first half too, Mick, throwing the classic show-and-go to poke metres through the ruck before Peter fired a peach back inside for Jayden to dot down three-two. Then came the first sting of the night: Peter put Mitch into open pasture for a scorching fifty-metre sprint to the stripe, only for the whistle to call the final pass forward."
+      },
+      {
+        "speaker": "Mick",
+        "style": "exasperated, animated, passionate",
+        "text": "Oof, that forward-pass ruling hurt! Bonsai leveled at three-all straight after, even though Dylan and Joely and Cam were making miracle touches everywhere. And then right before halftime, the referee gifted Bonsai back-to-back sets of twelve plays down on our line! They grounded one right on the hooter for four-three at oranges, and skipped out to five-three off the second-half restart."
+      },
+      {
+        "speaker": "Gazza",
+        "style": "admiring, steady, articulate",
+        "text": "Most sides fold when a younger, brisker opponent steals a two-try cushion early in the second half. Point Takeaway hit back instead. Matt pinned his ears back through the corridor, linked cleanly with brother Cam, and Jayden finished the family move for his hat-trick at four-five. Even after Bonsai dived low to push it to four-six, Mitch refused to go down... shedding grasping hands all the way to the line for five-six!"
+      },
+      {
+        "speaker": "Mick",
+        "style": "roaring, hyped, grinning",
+        "text": "<laugh> And Jayden was not stopping at three! Reece tore straight through them, popped the pill straight onto Jayden's chest, and four tries in a Grand Final locked us back at six apiece! Right when momentum swung our way, drama hit full throttle... Dylan dived within centimetres of scoring and dislocated his thumb cleanly on the turf!"
+      },
+      {
+        "speaker": "Gazza",
+        "style": "deadpan awe, calm, respectful",
+        "text": "Unbelievable grit. One of our supporters literally sprinted pitchside to haul Dylan's thumb back into place while the rest of the squad kept fighting at six-seven behind. Then, after Jayden saw another possible scorer pulled back for a forward pass, we witnessed the single most gruelling eighty seconds of touch footy this Redlands division has ever seen."
+      },
+      {
+        "speaker": "Mick",
+        "style": "incredulous, stunned, emphatic",
+        "text": "<sigh> Explain the physics of this, Gazza! Bonsai snatched an intercept that was clearly touched on the way through. Reece was screaming immediately for the automatic penalty, the referee waited an eternity to confirm the touch, and meanwhile Mitch tore flat out across practically the whole eighty metres of Cleveland turf to haul their runner down by his boot! The whistle finally brought play three-quarters back upfield... but Mitch collapsed on the tryline, vomiting with vision trouble and unable to sit up."
+      },
+      {
+        "speaker": "Gazza",
+        "style": "sober, empathetic, warm",
+        "text": "Nobody even realised how badly Mitch was knocked around at first while play swung back toward Bonsai's end, until the squad spotted him in real trouble in the far corner and called straight for first responders. Yet even missing our top scorer on the paddock, Cam fired a blistering juggle pass to Reece, and those two plus Jayden willed the ball over for seven-all with five minutes left."
+      },
+      {
+        "speaker": "Mick",
+        "style": "emotional, proud, husky",
+        "text": "Dylan still out there grimacing through a freshly relocated thumb, diving with Joely to land one final goal-line touch at seven-all... only for the officials to call it a fraction too late for seven-eight before fresh legs ran away late for seven-ten on the buzzer. <sigh> Scoreboard says runners-up, mate, but Graeme nailed what this club really accomplished tonight."
+      },
+      {
+        "speaker": "Gazza",
+        "style": "warm, proud, appreciative",
+        "text": "Listen to the gaffer's perspective: from I Grade, through H, G, and F Grades, all the way to pushing E Grade's unbeaten finals favourite right to the closing five minutes. Before anyone packs the boots away for summer, swing past The Point Takeaway chippy this week to shout Graeme and the family a well-earned feed of golden crispy fish, burgers with the lot, and hot chips with chicken salt."
+      },
+      {
+        "speaker": "Mick",
+        "style": "warm, festive, celebratory",
+        "text": "Hear, hear, Gaz! Fingers crossed Mack walks away with School Captain honours, speedy recovery to Mitch, Dylan's thumb, and BJ over the break! From Graeme, Gazza, and Mick\u2014have a bonza festive break, Merry Christmas to the entire Point Takeaway family, and we will see every single one of you back on the turf when the new season kicks off early in February!"
+      }
+    ],
+    "updatedAt": "2026-11-18T19:16:27.450539+00:00"
+  },
+  {
     "id": "the-wrap-semi-final-washout",
     "round": "Semi-Final (Washout)",
     "date": "2026-11-11",

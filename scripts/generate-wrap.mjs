@@ -148,6 +148,8 @@ Return a JSON array of 12-14 objects with "speaker" ('Mick' or 'Gazza') and "tex
 }
 
 // 5. Load or Generate Script
+const { auditAndRefineScript, loadRecentEpisodes } = await import('./wrap-diversity.mjs');
+
 const shouldRegenerate = process.argv.includes('--regenerate') || process.argv.includes('--write-script');
 const episodesPath = path.join('src', 'data', 'theWrapEpisodes.json');
 let script = [];
@@ -168,6 +170,14 @@ if (fs.existsSync(episodesPath) && !shouldRegenerate) {
 
 if (!script.length || shouldRegenerate) {
   script = await generateScriptWithFullThinking();
+  const recentEpisodes = loadRecentEpisodes(audioDir, 3);
+  const diversityAudit = await auditAndRefineScript(script, { recentEpisodes, apiKey, episodeMeta });
+  if (diversityAudit.refined) {
+    console.log(`✨ Anti-repetition guard refreshed script using archetype "${diversityAudit.archetypeUsed}" (maxOpenerSim=${diversityAudit.maxOpenerSim})`);
+    script = diversityAudit.script;
+  } else if (!diversityAudit.deterministic.passed) {
+    console.warn(`⚠️ Anti-repetition flags remained (${diversityAudit.deterministic.issues.join('; ')})`);
+  }
 }
 
 // 6. Build Multi-Speaker Parts with speechMetadata

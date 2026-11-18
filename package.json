@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "tsc && vite build",
     "preview": "vite preview",
-    "sync:ladder": "node scripts/sync-ladder.mjs"
+    "sync:ladder": "node scripts/sync-ladder.mjs",
+    "test:audit": "python tests/audit_wrap_suite.py"
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",

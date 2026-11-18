@@ -170,6 +170,14 @@ export const COMPETITION_DETAILS: CompDetails = {
     ],
   divisionResults: [
     {
+      round: 'Grand Finals (Championship Night)',
+      date: 'Wednesday, 18 November 2026',
+      matches: [
+        { homeTeam: 'Point Takeaway', awayTeam: 'Bonsai', homeScore: 7, awayScore: 10, field: 'Field 4', notes: 'E Grade Grand Final (6:15 PM) — 17-try classic (HT 3-4); Jayden (4), Reece (2) & Mitch score as Minor Premiers finish E Grade Runners-Up!' },
+        { homeTeam: 'United', awayTeam: 'Screws', homeScore: 10, awayScore: 5, field: 'Field 4', notes: 'F Grade Grand Final (7:05 PM) — United claim F Grade title 10-5' }
+      ]
+    },
+    {
       round: 'Semi-Finals (Finals Week 1 Washout)',
       date: 'Wednesday, 11 November 2026',
       matches: [
@@ -292,13 +300,13 @@ export const COMPETITION_DETAILS: CompDetails = {
   ],
   upcomingFixtures: [
     {
-      round: 'Grand Final (Expected 1 vs 2)',
-      date: 'Wednesday, 18 November 2026',
-      time: 'TBC (Redlands Grand Final Night)',
-      opponent: 'Bonsai',
-      field: 'Field TBC',
-      venue: 'Redlands Showgrounds, Cleveland',
-      notes: '🏆 GRAND FINAL SHOWDOWN (Expected 1 vs 2): Minor Premiers Point Takeaway (1st) take on 2nd-placed Bonsai following the Semi-Final lightning washout!'
+      round: '2027 Season 1 (Off-Season Break)',
+      date: 'Early February 2027',
+      time: 'Wednesday Nights (TBC)',
+      opponent: 'Season 1 2027 Draw TBC',
+      field: 'Redlands Showgrounds',
+      venue: 'Cleveland QLD',
+      notes: '🎄 Season 2 2026 Complete! Minor Premiers & E Grade Grand Finalists (climbing from I, H, G & F to E Grade). Merry Christmas to all — see you early February 2027!'
     }
   ]
 };

@@ -7,9 +7,12 @@ export const LadderAndFixtures: React.FC = () => {
   const nextMatch = upcomingFixtures[0];
   const [selectedRoundTab, setSelectedRoundTab] = useState<string>(divisionResults[0]?.round || 'Round 8');
 
-  const ptEntry = ladder.find(t => t.isPointTakeaway) || { pos: 3, won: 4, drawn: 1, lost: 2, points: 16 };
+  const ptEntry = ladder.find(t => t.isPointTakeaway) || { pos: 1, won: 7, drawn: 1, lost: 2, points: 25 };
+  const isOffSeason = /off-season|2027/i.test(nextMatch?.round || '');
   const cleanOpponentName = nextMatch?.opponent?.split('(')[0]?.trim()?.toLowerCase() || '';
-  const oppEntry = ladder.find(t => t.team.toLowerCase().includes(cleanOpponentName)) || { pos: 2, won: 5, drawn: 0, lost: 2, points: 17 };
+  const matchedOpponent = !isOffSeason
+    ? ladder.find(t => t.team.toLowerCase().includes(cleanOpponentName))
+    : undefined;
   const currentRoundData = divisionResults.find(r => r.round === selectedRoundTab) || divisionResults[0];
 
   return (
@@ -42,28 +45,38 @@ export const LadderAndFixtures: React.FC = () => {
               {/* VS Pill */}
               <div className="flex flex-col items-center justify-center">
                 <div className="w-12 h-12 rounded-full bg-emerald-500/20 border border-emerald-400/40 flex items-center justify-center text-emerald-300 font-black text-lg shadow-inner">
-                  VS
+                  {isOffSeason ? '2027' : 'VS'}
                 </div>
                 <div className="text-xs font-bold text-amber-400 mt-2 text-center uppercase tracking-wide">
-                  {/grand final/i.test(nextMatch.round)
-                    ? (ptEntry.points === oppEntry.points
+                  {isOffSeason
+                    ? '🎄 Off-Season • Back Early Feb 2027!'
+                    : /grand final/i.test(nextMatch.round)
+                    ? (matchedOpponent && ptEntry.points === matchedOpponent.points
                       ? `Level on ${ptEntry.points} pts - Grand Final Decider!`
                       : '🏆 Grand Final Showdown!')
                     : /semi[- ]?final|prelim/i.test(nextMatch.round)
                     ? 'Finals Knockout Showdown!'
-                    : ptEntry.points === oppEntry.points
-                    ? `Level on ${ptEntry.points} pts - ${(ptEntry.pos === 1 || oppEntry.pos === 1) ? 'Battle for 1st!' : 'Top-of-the-Table Clash!'}`
-                    : `${ptEntry.pos <= 4 && oppEntry.pos <= 4 ? 'Top 4 Showdown!' : 'Upcoming Clash'}`}
+                    : matchedOpponent && ptEntry.points === matchedOpponent.points
+                    ? `Level on ${ptEntry.points} pts - ${(ptEntry.pos === 1 || matchedOpponent.pos === 1) ? 'Battle for 1st!' : 'Top-of-the-Table Clash!'}`
+                    : `${matchedOpponent && ptEntry.pos <= 4 && matchedOpponent.pos <= 4 ? 'Top 4 Showdown!' : 'Upcoming Clash'}`}
                 </div>
               </div>
 
-              {/* Opponent */}
+              {/* Opponent / Season Status */}
               <div className="text-center md:text-right">
-                <div className="text-xs font-semibold uppercase tracking-wider text-amber-400 mb-1">Upcoming Opponent</div>
-                <div className="text-2xl sm:text-3xl font-black text-white tracking-tight">
-                  {nextMatch.opponent} ({oppEntry.pos === 1 ? '1st' : oppEntry.pos === 2 ? '2nd' : oppEntry.pos === 3 ? '3rd' : `${oppEntry.pos}th`})
+                <div className="text-xs font-semibold uppercase tracking-wider text-amber-400 mb-1">
+                  {isOffSeason ? 'Season Status' : 'Upcoming Opponent'}
                 </div>
-                <div className="text-xs text-slate-400 mt-1">{oppEntry.won}W - {oppEntry.drawn}D - {oppEntry.lost}L ({oppEntry.points} pts)</div>
+                <div className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+                  {matchedOpponent
+                    ? `${nextMatch.opponent} (${matchedOpponent.pos === 1 ? '1st' : matchedOpponent.pos === 2 ? '2nd' : matchedOpponent.pos === 3 ? '3rd' : `${matchedOpponent.pos}th`})`
+                    : nextMatch.opponent}
+                </div>
+                <div className="text-xs text-slate-400 mt-1">
+                  {matchedOpponent
+                    ? `${matchedOpponent.won}W - ${matchedOpponent.drawn}D - ${matchedOpponent.lost}L (${matchedOpponent.points} pts)`
+                    : 'E Grade Minor Premiers & Grand Finalists (I → E Grade)'}
+                </div>
               </div>
             </div>
 

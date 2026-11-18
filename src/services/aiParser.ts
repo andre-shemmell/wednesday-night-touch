@@ -202,15 +202,18 @@ export async function parseSmsWithGemini(
           body: JSON.stringify(requestBody),
         });
 
-        if (response.status === 503 || response.status === 429) {
+        if (response.status === 429 || response.status === 404) {
           const errBody = await response.text();
-          console.warn(`[${currentModel}] attempt ${attempt} got ${response.status} (High Demand): ${errBody}`);
+          console.warn(`[${currentModel}] quota/tier unavailable (${response.status}), moving to fallback: ${errBody.slice(0, 140)}`);
+          break;
+        }
+        if (response.status === 503) {
+          const errBody = await response.text();
+          console.warn(`[${currentModel}] attempt ${attempt} got 503 (High Demand): ${errBody}`);
           if (attempt === 1) {
-            // Wait 1.5s before retrying this model
             await new Promise(res => setTimeout(res, 1500));
             continue;
           }
-          // After attempt 2 on this model, break to fallback model in cascade
           break;
         }
 
